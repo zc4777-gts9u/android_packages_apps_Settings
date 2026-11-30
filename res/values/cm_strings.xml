@@ -191,4 +191,6 @@
     <string name="face_enrolling_close_to_continue">Fold phone during setup</string>
     <string name="face_enrolling_close_to_continue_description">The phone must be folded to set up or use Face Unlock</string>
     <string name="face_enrolling_do_it_later">Do it later</string>
+    <string name="always_palm_rejection_title">Always-on palm rejection</string>
+    <string name="always_palm_rejection_summary">Keep S Pen palm rejection active even when the pen is away from the screen</string>
 </resources>

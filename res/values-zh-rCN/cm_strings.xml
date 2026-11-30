@@ -105,4 +105,6 @@
     <string name="face_enrolling_close_to_continue">设置过程中折叠手机</string>
     <string name="face_enrolling_close_to_continue_description">手机必须折叠才能设置或使用面部解锁功能</string>
     <string name="face_enrolling_do_it_later">以后再说</string>
+    <string name="always_palm_rejection_title">始终启用手掌防误触</string>
+    <string name="always_palm_rejection_summary">S Pen 未靠近屏幕时也保持手掌防误触开启</string>
 </resources>
