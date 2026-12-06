@@ -282,13 +282,6 @@
             android:defaultValue="false"
             settings:requiresFeature="lineagehardware:FEATURE_HIGH_TOUCH_SENSITIVITY" />
 
-        <SwitchPreferenceCompat
-            android:key="always_palm_rejection"
-            android:persistent="false"
-            android:title="@string/always_palm_rejection_title"
-            android:summary="@string/always_palm_rejection_summary"
-            settings:controller="com.android.settings.display.AlwaysPalmRejectionPreferenceController" />
-
         <ListPreference
             android:key="theme"
             android:title="@string/device_theme"
